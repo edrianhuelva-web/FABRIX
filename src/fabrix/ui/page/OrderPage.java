@@ -25,7 +25,7 @@ public class OrderPage extends Page {
     private final JTable cartTable = Theme.table(cartModel, 44, 0);
     private final JLabel total = Theme.label("\u20B10.00", Theme.F_H2, Theme.TEXT);
     private final JComboBox<String> supplier = new JComboBox<>(new String[]{
-            "Maison Textiles", "Atelier Supply", "Studio Linen"});
+            "DarkRoom", "Eventied", "Bicol Shirts"});
     private final JLabel msg = Theme.label(" ", Theme.F_BASE, Theme.MUTED);
 
     private List<Product> shown = new ArrayList<>();
@@ -67,7 +67,7 @@ public class OrderPage extends Page {
         left.add(leftBottom, BorderLayout.SOUTH);
 
         // ----- right: cart -----
-        supplier.setEditable(true);
+        supplier.setEditable(false);
         Theme.styleCombo(supplier);
         cartTable.getColumnModel().getColumn(0).setPreferredWidth(200);
         cartTable.getColumnModel().getColumn(1).setPreferredWidth(50);

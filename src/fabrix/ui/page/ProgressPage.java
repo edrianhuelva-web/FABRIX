@@ -86,6 +86,7 @@ public class ProgressPage extends Page {
             svc.advanceOrder(o);
             String id = o.getId();
             app.refreshAll();
+            refresh();
             select(id);
             Theme.status(msg, o.getStatus().isFinal()
                     ? "Delivered! " + o.getUnits() + " units were added to your stock."
