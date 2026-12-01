@@ -1,5 +1,7 @@
-package fabrix;
+package fabrix.ui.components;
 
+import fabrix.model.OrderStatus;
+import fabrix.model.Product;
 import java.awt.*;
 import java.awt.event.FocusAdapter;
 import java.awt.event.FocusEvent;

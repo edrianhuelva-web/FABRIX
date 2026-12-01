@@ -1,4 +1,4 @@
-package fabrix;
+package fabrix.model;
 
 public enum OrderStatus {
     PENDING("Pending"),

@@ -1,4 +1,4 @@
-package fabrix;
+package fabrix.ui.components;
 
 import java.awt.*;
 import javax.swing.*;

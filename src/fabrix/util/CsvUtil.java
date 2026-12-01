@@ -1,4 +1,4 @@
-package fabrix;
+package fabrix.util;
 
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;

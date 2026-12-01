@@ -2,8 +2,18 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JFrame.java to edit this template
  */
-package fabrix;
 
+package fabrix.ui;
+
+import fabrix.service.InventoryService;
+import fabrix.model.Order;
+import fabrix.model.Product;
+import fabrix.ui.components.StatusCellRenderer;
+import fabrix.ui.page.AboutPage;
+import fabrix.ui.page.ProgressPage;
+import fabrix.ui.page.OrderPage;
+import fabrix.ui.page.AddPage;
+import fabrix.ui.page.StockPage;
 import java.awt.Color;
 import java.awt.Dimension;
 import java.awt.Font;
@@ -221,7 +231,7 @@ public class DashboardFrame extends javax.swing.JFrame {
         sidebarPanel = new javax.swing.JPanel();
         jLabel1 = new javax.swing.JLabel();
         jLabel2 = new javax.swing.JLabel();
-        roundedPanel1 = new fabrix.RoundedPanel();
+        roundedPanel1 = new fabrix.ui.components.RoundedPanel();
         jLabel3 = new javax.swing.JLabel();
         jLabel7 = new javax.swing.JLabel();
         jButton1 = new javax.swing.JButton();
@@ -230,27 +240,27 @@ public class DashboardFrame extends javax.swing.JFrame {
         jButton4 = new javax.swing.JButton();
         mainContentPanel = new javax.swing.JPanel();
         jLabel9 = new javax.swing.JLabel();
-        roundedPanel2 = new fabrix.RoundedPanel();
+        roundedPanel2 = new fabrix.ui.components.RoundedPanel();
         jLabel10 = new javax.swing.JLabel();
         jPanel1 = new javax.swing.JPanel();
-        roundedPanel4 = new fabrix.RoundedPanel();
+        roundedPanel4 = new fabrix.ui.components.RoundedPanel();
         jLabel11 = new javax.swing.JLabel();
         lblTotalItems = new javax.swing.JLabel();
         jLabel13 = new javax.swing.JLabel();
-        roundedPanel5 = new fabrix.RoundedPanel();
+        roundedPanel5 = new fabrix.ui.components.RoundedPanel();
         jLabel12 = new javax.swing.JLabel();
         lblLowStock = new javax.swing.JLabel();
         jLabel14 = new javax.swing.JLabel();
-        roundedPanel3 = new fabrix.RoundedPanel();
+        roundedPanel3 = new fabrix.ui.components.RoundedPanel();
         jLabel15 = new javax.swing.JLabel();
         lblPendingOrders = new javax.swing.JLabel();
         jLabel16 = new javax.swing.JLabel();
         jPanel2 = new javax.swing.JPanel();
-        roundedPanel6 = new fabrix.RoundedPanel();
+        roundedPanel6 = new fabrix.ui.components.RoundedPanel();
         jLabel17 = new javax.swing.JLabel();
         jScrollPane1 = new javax.swing.JScrollPane();
         tblLowStock = new javax.swing.JTable();
-        roundedPanel7 = new fabrix.RoundedPanel();
+        roundedPanel7 = new fabrix.ui.components.RoundedPanel();
         jLabel18 = new javax.swing.JLabel();
         jScrollPane2 = new javax.swing.JScrollPane();
         tblRecentOrders = new javax.swing.JTable();
@@ -646,13 +656,13 @@ public class DashboardFrame extends javax.swing.JFrame {
     private javax.swing.JLabel lblPendingOrders;
     private javax.swing.JLabel lblTotalItems;
     private javax.swing.JPanel mainContentPanel;
-    private fabrix.RoundedPanel roundedPanel1;
-    private fabrix.RoundedPanel roundedPanel2;
-    private fabrix.RoundedPanel roundedPanel3;
-    private fabrix.RoundedPanel roundedPanel4;
-    private fabrix.RoundedPanel roundedPanel5;
-    private fabrix.RoundedPanel roundedPanel6;
-    private fabrix.RoundedPanel roundedPanel7;
+    private fabrix.ui.components.RoundedPanel roundedPanel1;
+    private fabrix.ui.components.RoundedPanel roundedPanel2;
+    private fabrix.ui.components.RoundedPanel roundedPanel3;
+    private fabrix.ui.components.RoundedPanel roundedPanel4;
+    private fabrix.ui.components.RoundedPanel roundedPanel5;
+    private fabrix.ui.components.RoundedPanel roundedPanel6;
+    private fabrix.ui.components.RoundedPanel roundedPanel7;
     private javax.swing.JPanel sidebarPanel;
     private javax.swing.JTable tblLowStock;
     private javax.swing.JTable tblRecentOrders;

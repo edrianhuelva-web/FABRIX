@@ -1,5 +1,13 @@
-package fabrix;
+package fabrix.ui.page;
 
+import fabrix.model.CartItem;
+import fabrix.ui.DashboardFrame;
+import fabrix.FABRIX;
+import fabrix.service.InventoryService;
+import fabrix.model.Order;
+import fabrix.model.Product;
+import fabrix.ui.components.Theme;
+import fabrix.ui.page.Page;
 import java.awt.*;
 import java.util.ArrayList;
 import java.util.List;

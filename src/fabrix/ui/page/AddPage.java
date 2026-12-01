@@ -1,5 +1,10 @@
-package fabrix;
+package fabrix.ui.page;
 
+import fabrix.ui.DashboardFrame;
+import fabrix.service.InventoryService;
+import fabrix.model.Product;
+import fabrix.ui.components.Theme;
+import fabrix.ui.page.Page;
 import java.awt.*;
 import javax.swing.*;
 

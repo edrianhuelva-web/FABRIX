@@ -137,7 +137,7 @@
             </Property>
           </Properties>
         </Component>
-        <Container class="fabrix.RoundedPanel" name="roundedPanel1">
+        <Container class="fabrix.ui.components.RoundedPanel" name="roundedPanel1">
           <Properties>
             <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
               <Color blue="43" green="c6" red="ee" type="rgb"/>
@@ -320,7 +320,7 @@
             <Property name="text" type="java.lang.String" value="Dashboard"/>
           </Properties>
         </Component>
-        <Container class="fabrix.RoundedPanel" name="roundedPanel2">
+        <Container class="fabrix.ui.components.RoundedPanel" name="roundedPanel2">
           <Properties>
             <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
               <Color blue="43" green="c6" red="ee" type="rgb"/>
@@ -369,7 +369,7 @@
             <Property name="rows" type="int" value="1"/>
           </Layout>
           <SubComponents>
-            <Container class="fabrix.RoundedPanel" name="roundedPanel4">
+            <Container class="fabrix.ui.components.RoundedPanel" name="roundedPanel4">
               <Properties>
                 <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
                   <Color blue="ff" green="ff" red="ff" type="rgb"/>
@@ -429,7 +429,7 @@
                 </Component>
               </SubComponents>
             </Container>
-            <Container class="fabrix.RoundedPanel" name="roundedPanel5">
+            <Container class="fabrix.ui.components.RoundedPanel" name="roundedPanel5">
               <Properties>
                 <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
                   <Color blue="ff" green="ff" red="ff" type="rgb"/>
@@ -489,7 +489,7 @@
                 </Component>
               </SubComponents>
             </Container>
-            <Container class="fabrix.RoundedPanel" name="roundedPanel3">
+            <Container class="fabrix.ui.components.RoundedPanel" name="roundedPanel3">
               <Properties>
                 <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
                   <Color blue="ff" green="ff" red="ff" type="rgb"/>
@@ -565,7 +565,7 @@
             <Property name="rows" type="int" value="1"/>
           </Layout>
           <SubComponents>
-            <Container class="fabrix.RoundedPanel" name="roundedPanel6">
+            <Container class="fabrix.ui.components.RoundedPanel" name="roundedPanel6">
               <Properties>
                 <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
                   <Color blue="ff" green="ff" red="ff" type="rgb"/>
@@ -670,7 +670,7 @@
                 </Container>
               </SubComponents>
             </Container>
-            <Container class="fabrix.RoundedPanel" name="roundedPanel7">
+            <Container class="fabrix.ui.components.RoundedPanel" name="roundedPanel7">
               <Properties>
                 <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
                   <Color blue="ff" green="ff" red="ff" type="rgb"/>

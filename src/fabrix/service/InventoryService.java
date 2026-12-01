@@ -1,4 +1,13 @@
-package fabrix;
+package fabrix.service;
+
+import fabrix.model.CartItem;
+import fabrix.model.Cart;
+import fabrix.model.OrderStatus;
+import fabrix.model.Order;
+import fabrix.model.Product;
+
+import fabrix.repo.ProductRepository;
+import fabrix.repo.OrderRepository;
 
 import java.io.IOException;
 import java.nio.file.Path;

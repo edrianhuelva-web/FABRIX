@@ -1,5 +1,8 @@
-package fabrix;
+package fabrix.ui.page;
 
+import fabrix.ui.DashboardFrame;
+import fabrix.service.InventoryService;
+import fabrix.ui.components.Theme;
 import java.awt.BorderLayout;
 import javax.swing.BorderFactory;
 import javax.swing.JPanel;

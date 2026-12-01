@@ -1,4 +1,4 @@
-package fabrix;
+package fabrix.model;
 
 public class CartItem {
     private final String sku;

@@ -1,5 +1,6 @@
-package fabrix;
+package fabrix.model;
 
+import fabrix.model.Product;
 import java.util.ArrayList;
 import java.util.List;
 

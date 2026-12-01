@@ -1,5 +1,7 @@
-package fabrix;
+package fabrix.repo;
 
+import fabrix.util.CsvUtil;
+import fabrix.model.Product;
 import java.io.IOException;
 import java.nio.file.Path;
 import java.util.ArrayList;

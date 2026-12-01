@@ -1,4 +1,4 @@
-package fabrix;
+package fabrix.model;
 
 public class Product {
 
