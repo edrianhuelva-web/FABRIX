@@ -1,5 +1,7 @@
+//PAckage Declaration
 package fabrix.repo;
 
+//Imports for java class
 import fabrix.util.CsvUtil;
 import fabrix.model.CartItem;
 import fabrix.model.OrderStatus;
@@ -10,12 +12,16 @@ import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
+//Handles saving and retrieving order records from  the orders.csv file
 public class OrderRepository {
     private static final String HEADER = "orderId,supplier,placedAt,status,lines";
     private final Path file;
 
     public OrderRepository(Path file) { this.file = file; }
-
+    
+    /*  Practically the same as in ProductRepository.java, reads saved records and converts each record into an order object 
+        with its cart items
+    */
     public List<Order> loadAll() throws IOException {
         if (!HEADER.equals(CsvUtil.header(file))) saveAll(seed());
         List<Order> orders = new ArrayList<>();
@@ -30,7 +36,8 @@ public class OrderRepository {
         }
         return orders;
     }
-
+    
+    //Also converts the order information into CSV.records and saves them to orders.csv file
     public void saveAll(List<Order> orders) throws IOException {
         List<String> lines = new ArrayList<>();
         for (Order o : orders) {

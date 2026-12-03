@@ -1,5 +1,7 @@
+//Package Declaration
 package fabrix.util;
 
+//Imports for java class
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
@@ -7,6 +9,7 @@ import java.nio.file.Path;
 import java.util.ArrayList;
 import java.util.List;
 
+//Provides the utility methods for reading, parsing, formatting, and writing CSV data
 public final class CsvUtil {
     private CsvUtil() {}
 
@@ -22,7 +25,8 @@ public final class CsvUtil {
         }
         return sb.toString();
     }
-
+    
+    //Separates a CSV record into individual fields, and handles commas & quotation marks inside the field values
     public static String[] parseLine(String line) {
         List<String> out = new ArrayList<>();
         StringBuilder cur = new StringBuilder();
@@ -55,7 +59,8 @@ public final class CsvUtil {
         }
         return rows;
     }
-
+    
+    //Write a CSV header and its records to the specified file. Also creates the parent directory if it does not exist
     public static void write(Path file, String header, List<String> lines) throws IOException {
         if (file.getParent() != null) Files.createDirectories(file.getParent());
         List<String> all = new ArrayList<>();

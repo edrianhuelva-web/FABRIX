@@ -2,10 +2,17 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JFrame.java to edit this template
  */
+/*  OOP GROUP 7: FABRIX Inventory System
+    Main Package: Holds navigation constants and Jframe shell
+    fabrix package also holds the png for the system's logo
+*/
+
+// Package Declaration
 package fabrix;
 
 public class FABRIX extends javax.swing.JFrame {
     
+    //Variables represent the different section of FABRIX
     public static final String DASHBOARD = "dashboard";
     public static final String STOCK = "stock";
     public static final String ADD = "add";
@@ -13,6 +20,7 @@ public class FABRIX extends javax.swing.JFrame {
     public static final String PROGRESS = "progress";
     public static final String ABOUT = "about";
     
+    //Logger object helps record the info for the inventory system
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(FABRIX.class.getName());
 
     /**

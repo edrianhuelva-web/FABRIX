@@ -1,5 +1,7 @@
+//Package Declaration
 package fabrix.service;
 
+//Imports for java class
 import fabrix.model.CartItem;
 import fabrix.model.Cart;
 import fabrix.model.OrderStatus;
@@ -19,6 +21,8 @@ import java.util.Comparator;
 import java.util.List;
 import java.util.TreeSet;
 
+//Handles the main inventory and order operations
+//Coordinates product and order data (searching, managing stock, etc)
 public class InventoryService {
     public static final String ALL_CATEGORIES = "All categories";
     public static final String[] LEVELS = {"All stock levels", "In Stock", "Low Stock", "Out of Stock"};
@@ -28,7 +32,8 @@ public class InventoryService {
     private final List<Product> products;
     private final List<Order> orders;
     private final Cart cart = new Cart();
-
+    
+    //Initializes product and order repositories, then loads saved records from data folder
     public InventoryService() throws IOException {
         Path dir = Paths.get("data");
         productRepo = new ProductRepository(dir.resolve("products.csv"));
@@ -41,6 +46,9 @@ public class InventoryService {
     public List<Order> getOrders() { return orders; }
     public Cart getCart() { return cart; }
     
+    /*Searches products in the system using a keyword, category, and stock level
+      Only returns products that match the select filters
+    */
     public List<Product> search(String query, String category, int levelIndex) {
         String q = query == null ? "" : query.trim().toLowerCase();
         List<Product> out = new ArrayList<>();
@@ -62,16 +70,22 @@ public class InventoryService {
         for (Product p : products) set.add(p.getCategory());
         return new ArrayList<>(set);
     }
+    
+    //Calculates the total number of clothing units currently available
     public int totalUnits() {
         int n = 0;
         for (Product p : products) n += p.getStock();
         return n;
     }
+    
+    //Counts products that have low or zero stock (Used to display alerts on dashbaord)
     public int lowStockAlerts() {
         int n = 0;
         for (Product p : products) if (p.getLevel() != Product.Level.IN_STOCK) n++;
         return n;
     }
+    
+    //Counts pending orders
     public int pendingOrders() {
         int n = 0;
         for (Order o : orders) if (o.getStatus() == OrderStatus.PENDING) n++;

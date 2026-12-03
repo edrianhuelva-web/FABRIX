@@ -3,8 +3,16 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JFrame.java to edit this template
  */
 
+/*  OOP GROUP 7:
+    DashboardFrame - Main Window of FABRIX Inventory System
+    Displays the dashboard and manages navigation of the app (Stock, add product, etc)
+    (Run this file for the presentation)
+*/
+
+//Package Declaration
 package fabrix.ui;
 
+//Imports to help the inventory system function
 import fabrix.service.InventoryService;
 import fabrix.model.Order;
 import fabrix.model.Product;
@@ -22,18 +30,19 @@ import javax.swing.JTable;
 import java.io.IOException;
 import javax.swing.JOptionPane;
 import javax.swing.table.DefaultTableModel;
+
 /**
  *
  * @author Pacunduu
  */
+
 public class DashboardFrame extends javax.swing.JFrame {
     
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(DashboardFrame.class.getName());
     private InventoryService service;
 
-    /**
-     * Creates new form DashboardFrame
-     */
+    //Initializes the dashboard window and applies interface styling
+    //Also loads inventory and order info
     public DashboardFrame() {
         initComponents();
         setIconImage(new javax.swing.ImageIcon(getClass().getResource("/fabrix/logo.png")).getImage());
@@ -48,6 +57,7 @@ public class DashboardFrame extends javax.swing.JFrame {
         }
     }
     
+    // Applies custom appearance and hover behavior to navigation buttons in the sidebar
     private void styleSidebar() {
         javax.swing.JButton[] navButtons = {jButton1, jButton2, jButton3, jButton4};
         for (javax.swing.JButton btn : navButtons) {
@@ -79,7 +89,8 @@ public class DashboardFrame extends javax.swing.JFrame {
         }
         jLabel3.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
     }
-
+    
+    //Formats the active buttons on the dashboard
     private void updateActiveButton(String pageName) {
         Color activeBg = new Color(238, 198, 67);
         Color inactiveBg = new Color(20, 20, 20);
@@ -105,6 +116,8 @@ public class DashboardFrame extends javax.swing.JFrame {
             btns[i].repaint();
         }
     }
+    
+    //Helps load data on the dashboard
     public void loadDashboardData() {
         lblTotalItems.setText(String.format("%,d", service.totalUnits()));
         lblLowStock.setText(String.valueOf(service.lowStockAlerts()));
@@ -122,6 +135,7 @@ public class DashboardFrame extends javax.swing.JFrame {
             ordersModel.addRow(new Object[]{ o.getId(), o.getSupplier(), o.getStatus().toString() });
         }
     }
+    
     public void refreshAll() {
         loadDashboardData();
     }
@@ -140,7 +154,10 @@ public class DashboardFrame extends javax.swing.JFrame {
     private OrderPage orderPage;
     private ProgressPage progressPage;
     private AboutPage aboutPage;
-
+    
+    /*  Displays selected page inside the main control panel.
+        Creates the page when it's first openedand refreshes its info when user navigates it.
+    */
     public void show(String pageName) {
         updateActiveButton(pageName);
         
@@ -190,6 +207,7 @@ public class DashboardFrame extends javax.swing.JFrame {
         mainContentPanel.revalidate();
         mainContentPanel.repaint();
     }
+    
     private void styleTables() {
         
     jScrollPane1.setBorder(BorderFactory.createEmptyBorder());

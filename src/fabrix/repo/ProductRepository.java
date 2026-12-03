@@ -1,5 +1,7 @@
+//Package Declaration
 package fabrix.repo;
 
+//Imports for java class
 import fabrix.util.CsvUtil;
 import fabrix.model.Product;
 import java.io.IOException;
@@ -7,12 +9,14 @@ import java.nio.file.Path;
 import java.util.ArrayList;
 import java.util.List;
 
+//Handles reading and writing of product information to the products.csv file
 public class ProductRepository {
     private static final String HEADER = "sku,name,category,collection,size,price,stock";
     private final Path file;
 
     public ProductRepository(Path file) { this.file = file; }
-
+    
+    //Loads all product records and initializes the file with sample products if necessary
     public List<Product> loadAll() throws IOException {
         if (!HEADER.equals(CsvUtil.header(file))) saveAll(seed());
         List<Product> list = new ArrayList<>();
@@ -21,7 +25,8 @@ public class ProductRepository {
         }
         return list;
     }
-
+    
+    //Saves the current product list to the CSV file and converts each Product object into a CSV record
     public void saveAll(List<Product> products) throws IOException {
         List<String> lines = new ArrayList<>();
         for (Product p : products) {

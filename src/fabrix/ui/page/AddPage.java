@@ -1,5 +1,7 @@
+//Package Declaration
 package fabrix.ui.page;
 
+//Imports for java class
 import fabrix.ui.DashboardFrame;
 import fabrix.service.InventoryService;
 import fabrix.model.Product;
